@@ -33,6 +33,7 @@
 | `parking_details` | string        |                       |
 | `payment_options` | string        |                       |
 
+- index on `name`
 - has_many `users`
 - has_many `commenters`
 - has_many `reservations`
@@ -64,6 +65,7 @@
 
 - belongs_to `user`
 - belongs_to `restaurant`
+- has_many `commented_users`
 
 ## `restaurant favorites/saves`
 | **column name** | **data type** | **details**           |

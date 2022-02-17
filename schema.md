@@ -16,7 +16,7 @@
 - has_many `saved_restaurants`
 - has_many `commented_restaurants`
 
-## restaurants
+## `restaurants`
 | **column name**   | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | integer       | not null, primary key |
@@ -37,7 +37,7 @@
 - has_many `commenters`
 - has_many `reservations`
 
-## reservations
+## `reservations`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -50,10 +50,17 @@
 - belongs_to `user`
 - belongs_to `restaurant`
 
-## comments
-id, body, food_rating, service_rating, ambience_rating, value_rating, user_id, restaurant_id 
-
-
+## `comments`
+| **column name**   | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | integer       | not null, primary key |
+| `body`            | text          | not null, limit: 280  |
+| `food_rating`     | integer       | not null              |
+| `service_rating`  | integer       | not null              |
+| `ambience_rating` | integer       | not null              |
+| `value_rating`    | integer       | not null              |
+| `restaurant_id`   | integer       | not null, foreign key |
+| `user_id`         | integer       | not null, foreign key |
 
 - belongs_to `user`
 - belongs_to `restaurant`

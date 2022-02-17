@@ -17,12 +17,46 @@
 - has_many `commented_restaurants`
 
 ## restaurants
-id, name, location, description, contact,
- 
+| **column name**   | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | integer       | not null, primary key |
+| `name`            | string        | not null, indexed     |
+| `address`         | string        | not null              |
+| `description`     | text          | not null, limit: 280  |
+| `phone`           | string        | not null              |
+| `cuisine`         | string        | not null              |
+| `expense`         | integer       |                       |
+| `neighborhood`    | string        |                       |
+| `operation_hours` | string        |                       |
+| `dining_style`    | string        |                       |
+| `dress_code`      | string        |                       |
+| `parking_details` | string        |                       |
+| `payment_options` | string        |                       |
+
+- has_many `users`
+- has_many `commenters`
+- has_many `reservations`
 
 ## reservations
+id, data, time, party_size, user_id, restaurant_id 
 
+
+- belongs_to `user`
+- belongs_to `restaurant`
 
 ## comments
-id, rating,  
+id, body, food_rating, service_rating, ambience_rating, value_rating, user_id, restaurant_id 
+
+
+
+- belongs_to `user`
+- belongs_to `restaurant`
+
+## restaurant favorites/saves
+id, user_id, restaurant_id 
+
+
+
+- belongs_to `user`
+- belongs_to `restaurant`
 

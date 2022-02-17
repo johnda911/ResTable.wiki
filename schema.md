@@ -1,5 +1,5 @@
 # Schema
-## users
+## `users`
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -38,8 +38,14 @@
 - has_many `reservations`
 
 ## reservations
-id, data, time, party_size, user_id, restaurant_id 
-
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `date`          | datetime      | not null              |
+| `time`          | datetime      | not null              |
+| `party_size`    | integer       | not null              |
+| `restaurant_id` | integer       | not null, foreign key |
+| `user_id`       | integer       | not null, foreign key |
 
 - belongs_to `user`
 - belongs_to `restaurant`

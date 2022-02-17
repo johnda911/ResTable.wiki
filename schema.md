@@ -65,10 +65,12 @@
 - belongs_to `user`
 - belongs_to `restaurant`
 
-## restaurant favorites/saves
-id, user_id, restaurant_id 
-
-
+## `restaurant favorites/saves`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `restaurant_id` | integer       | not null, foreign key |
+| `user_id`       | integer       | not null, foreign key |
 
 - belongs_to `user`
 - belongs_to `restaurant`

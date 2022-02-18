@@ -13,7 +13,7 @@
 * `DELETE /api/session` - log out
 
 ### `restaurants`
-* `GET /api/restaurants` - list our all the restaurants available for reservation based on filtered data
+* `GET /api/restaurants` - list our all the restaurants available for reservation (filtered by `data`/`params`)
 * `GET /api/restaurants/:id` - returns specific restaurant(along with relevant comments)
 
 ### `reservations`

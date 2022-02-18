@@ -6,16 +6,12 @@
 ## API Endpoints
 ### `users`
 * `GET /api/users` - returns the user information of displayed comments, reserved restaurants, and saved restaurants
-* `PATCH /api/users` - edit a user profile information
+* `PATCH /api/users/:id` - edit a user profile information
+* `POST /api/users` - sign up
 
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-
-### `users`
-* `GET /api/users` - returns the user information of displayed comments, reserved restaurants, and saved restaurants
-* `PATCH /api/users/:id` - edit a user profile information
-* `POST /api/users` - sign up
 
 ### `restaurants`
 * `GET /api/restaurants` - list our all the restaurants available for reservation based on filtered data

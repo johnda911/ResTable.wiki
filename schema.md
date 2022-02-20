@@ -67,7 +67,7 @@
 - belongs_to `restaurant`
 - has_many `commented_users`
 
-## `restaurant favorites/saves`
+## `saved_restaurant`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |

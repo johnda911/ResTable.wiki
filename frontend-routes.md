@@ -39,5 +39,5 @@ The following routes will be defined in the App Component, and will render the c
         - `CommentsIndex`
             + `CommentsIndexItems`
 # Modals:
-* `signup`
-* `signin`
+* signup
+* signin

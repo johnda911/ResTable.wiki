@@ -1,3 +1,4 @@
+# Organization for Frontend Components:
 * Root
     * App
         - NavSidebar
@@ -5,3 +6,34 @@
         - [Main Component]
         - Footer
 # Routes
+The following routes will be defined in the App Component, and will render the components as the [Main Component] above. The NavSideBar and footer components are always rendered for all routes.
+**User's Profile**
+* `/users/:userId`
+    * `ProfileBanner`
+    * `UserInfo`
+    * `Reservations` (`/users/:userId/reservations`)
+        - `ReservationIndex`
+            + `ReservationIndexItems`
+                 - `ReservationIndexComment`
+    * `Favorites` (`/users/:userId/favorites`)
+        - `FavoritesIndex`
+            + `FavoritesIndexItems`
+
+**Restaurant's Profile**
+* `/restaurants/:restaurantId`
+    * `RestaurantInfo`
+        - `RestaurantInfoItems`
+    * `SaveRestaurant`
+    * `MakeReservation`
+    * `Comments` (`/restaurants/:restaurantId/comments`)
+        - `CommentsIndex`
+            + `CommentsIndexItems`
+
+**Restaurants' Search**
+* `/search`
+    * `SearchBar`
+    * `SearchResultIndex`
+        - `SearchResultIndexItems`
+        - `SearchResultIndexFilters`
+
+**Restaurants' Comments**

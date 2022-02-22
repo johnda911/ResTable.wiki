@@ -31,7 +31,7 @@ The following routes will be defined in the App Component, and will render the c
             + `CommentsIndexItems`
 
 **Restaurants' Search**
-* `/search`
+* `/home`
     * `SearchBar`
     * `SearchResultIndex`
         - `SearchResultIndexItems`

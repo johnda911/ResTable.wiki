@@ -8,6 +8,15 @@
 # Routes
 The following routes will be defined in the App Component, and will render the components as the [Main Component] above. The NavSideBar and footer components are always rendered for all routes.
 
+**Restaurants' Search**
+* `/`
+    * `SearchBar`
+    * `RestaurantsIndex`
+* `/search`
+    * `SearchResultIndex`
+        - `SearchResultIndexItems`
+        - `SearchResultIndexFilters`
+
 **User's Profile**
 * `/users/:userId`
     * `ProfileBanner`
@@ -29,10 +38,3 @@ The following routes will be defined in the App Component, and will render the c
     * `Comments` (`/restaurants/:restaurantId/comments`)
         - `CommentsIndex`
             + `CommentsIndexItems`
-
-**Restaurants' Search**
-* `/home`
-    * `SearchBar`
-    * `SearchResultIndex`
-        - `SearchResultIndexItems`
-        - `SearchResultIndexFilters`

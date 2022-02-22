@@ -35,6 +35,6 @@ The following routes will be defined in the App Component, and will render the c
         - `RestaurantInfoItems`
     * `SaveRestaurant`
     * `MakeReservation`
-    * `Comments` (`/restaurants/:restaurantId/comments`)
+    * `Comments`
         - `CommentsIndex`
             + `CommentsIndexItems`

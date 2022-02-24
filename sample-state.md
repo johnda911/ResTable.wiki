@@ -67,6 +67,10 @@
   　2: {
      id: 2,
      body: "This restaurant has a great dining environment.",
+     foodRating: 5,
+     serviceRating: 5,
+     ambienceRating: 5,
+     valueRating: 5,
      restaurantId: 1,
      userId: 5
     }

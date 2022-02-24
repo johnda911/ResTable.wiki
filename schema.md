@@ -25,7 +25,7 @@
 | `name`            | string        | not null, indexed     |
 | `address`         | string        | not null              |
 | `description`     | text          | not null, limit: 280  |
-| `phone`           | string        |                       |
+| `phone`           | string        | not null              |
 | `cuisine`         | string        | not null              |
 | `expense`         | integer       |                       |
 | `neighborhood`    | string        |                       |

@@ -7,14 +7,16 @@
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
+| `updated_at`      | datetime      | not null                  |
+| `created_at`      | datetime      | not null                  |
 
 - index on `username`, unique: true
 - index on `email`, unique: true
 - index on `session_token`, unique: true
-- has_many `reservations`
-- has_many `comments`
-- has_many `saved_restaurants`
-- has_many `commented_restaurants`
+- `has_many` `reservations`
+- `has_many` `comments`
+- `has_many` `saved_restaurants`
+- `has_many` `commented_restaurants`
 
 ## `restaurants`
 | **column name**   | **data type** | **details**           |
@@ -32,11 +34,13 @@
 | `dress_code`      | string        |                       |
 | `parking_details` | string        |                       |
 | `payment_options` | string        |                       |
+| `updated_at`      | datetime      | not null              |
+| `created_at`      | datetime      | not null              |
 
 - index on `name`
-- has_many `users`
-- has_many `commenters`
-- has_many `reservations`
+- `has_many` `users`
+- `has_many` `commenters`
+- `has_many` `reservations`
 
 ## `reservations`
 | **column name** | **data type** | **details**           |
@@ -47,9 +51,11 @@
 | `party_size`    | integer       | not null              |
 | `restaurant_id` | integer       | not null, foreign key |
 | `user_id`       | integer       | not null, foreign key |
+| `updated_at`    | datetime      | not null              |
+| `created_at`    | datetime      | not null              |
 
-- belongs_to `user`
-- belongs_to `restaurant`
+- `belongs_to` `user`
+- `belongs_to` `restaurant`
 
 ## `comments`
 | **column name**   | **data type** | **details**           |
@@ -62,10 +68,12 @@
 | `value_rating`    | integer       | not null              |
 | `restaurant_id`   | integer       | not null, foreign key |
 | `user_id`         | integer       | not null, foreign key |
+| `updated_at`      | datetime      | not null              |
+| `created_at`      | datetime      | not null              |
 
-- belongs_to `user`
-- belongs_to `restaurant`
-- has_many `commented_users`
+- `belongs_to` `user`
+- `belongs_to` `restaurant`
+- `has_many` `commented_users`
 
 ## `saved_restaurants`
 | **column name** | **data type** | **details**           |
@@ -73,7 +81,9 @@
 | `id`            | integer       | not null, primary key |
 | `restaurant_id` | integer       | not null, foreign key |
 | `user_id`       | integer       | not null, foreign key |
+| `updated_at`    | datetime      | not null              |
+| `created_at`    | datetime      | not null              |
 
-- belongs_to `user`
-- belongs_to `restaurant`
+- `belongs_to` `user`
+- `belongs_to` `restaurant`
 

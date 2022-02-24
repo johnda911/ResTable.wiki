@@ -25,7 +25,7 @@
 | `name`            | string        | not null, indexed     |
 | `address`         | string        | not null              |
 | `description`     | text          | not null, limit: 280  |
-| `phone`           | string        | not null              |
+| `phone`           | string        |                       |
 | `cuisine`         | string        | not null              |
 | `expense`         | integer       |                       |
 | `neighborhood`    | string        |                       |
@@ -49,6 +49,7 @@
 | `date`          | datetime      | not null              |
 | `time`          | datetime      | not null              |
 | `party_size`    | integer       | not null              |
+| `phone`         | string        | not null              |
 | `restaurant_id` | integer       | not null, foreign key |
 | `user_id`       | integer       | not null, foreign key |
 | `updated_at`    | datetime      | not null              |

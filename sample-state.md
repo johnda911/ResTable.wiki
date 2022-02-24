@@ -30,6 +30,7 @@
      id: 1,
      name: "Popeyes",
      address: "Address1",
+     phone: "Phone1",
      description: "Description1",
      cuisine: "Comfort Food",
      expense: "$$",
@@ -43,6 +44,7 @@
      date: "1/1/2021",
      time: "8:00 pm",
      partySize: "6",
+     phone: "123456",
      restaurantId: 1,
      userId: 1
     },

@@ -1,10 +1,10 @@
 # Organization for Frontend Components:
 * Root
     * App
-        - NavSidebar
-            + NavLinks
+        - `NavSidebar`
+            + `NavLinks`
         - [Main Component]
-        - Footer
+        - `Footer`
 # Routes
 The following routes will be defined in the App Component, and will render the components as the [Main Component] above. The NavSideBar and footer components are always rendered for all routes.
 

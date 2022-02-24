@@ -75,7 +75,7 @@
 - `belongs_to` `restaurant`
 - `has_many` `commented_users`
 
-## `saved_restaurants`
+## `favorites`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -86,4 +86,5 @@
 
 - `belongs_to` `user`
 - `belongs_to` `restaurant`
+- this is a joins table
 

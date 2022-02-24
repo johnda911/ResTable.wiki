@@ -6,6 +6,9 @@ ResTable, an OpenTable clone, is an online restaurant-reservation service that a
 
 ## 2. Splash/Authentication(2.5 days)
    - Landing page from navigation to the root route will differ between logged in and logged out users
+       + logged in users will see a navbar that has 3 dropdown menu:
+
+       + logged out users will see
    - User can sign up for new accounts, sign in to existing accounts, and log out from current user.
    - Users can use a demo login with full access to the site rather than creating a new account.
    - When signing up, users will be asked to provide information to populate their profile that can be edited.

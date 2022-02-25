@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed comments, reserved restaurants, and saved restaurants
+* `GET /api/users/:id` - returns the user information of displayed comments, reserved restaurants, and saved restaurants
 * `POST /api/users` - sign up
 
 ### `session`

@@ -24,7 +24,6 @@ The following routes will be defined in the App Component, and will render the c
     * `Reservations` (`/users/:userId/reservations`)
         - `ReservationIndex`
             + `ReservationIndexItems`
-                 - `ReservationIndexComment`
     * `Favorites` (`/users/:userId/favorites`)
         - `FavoritesIndex`
             + `FavoritesIndexItems`
@@ -38,6 +37,11 @@ The following routes will be defined in the App Component, and will render the c
     * `Comments`
         - `CommentsIndex`
             + `CommentsIndexItems`
+
+**Diner's Comment**
+* `/restaurants/:restaurantId/comment`
+    * `CreateComment`
+
 # Modals:
 * signup
 * signin

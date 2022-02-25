@@ -55,6 +55,8 @@
 | `updated_at`    | datetime      | not null              |
 | `created_at`    | datetime      | not null              |
 
+- index on `restaurant_id`
+- index on `user_id`
 - `belongs_to` `user`
 - `belongs_to` `restaurant`
 
@@ -72,6 +74,8 @@
 | `updated_at`      | datetime      | not null              |
 | `created_at`      | datetime      | not null              |
 
+- index on `restaurant_id`
+- index on `user_id`
 - `belongs_to` `user`
 - `belongs_to` `restaurant`
 - `has_many` `commented_users`
@@ -85,6 +89,8 @@
 | `updated_at`    | datetime      | not null              |
 | `created_at`    | datetime      | not null              |
 
+- index on `restaurant_id`
+- index on `user_id`
 - `belongs_to` `user`
 - `belongs_to` `restaurant`
 - this is a joins table

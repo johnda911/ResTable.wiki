@@ -45,4 +45,4 @@ The following routes will be defined in the `App` Component, and will render the
 # Modals:
 * signup
 * signin
-    * `/signin`
+    * `/login`

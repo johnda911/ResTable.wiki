@@ -86,5 +86,11 @@
   login: ["Incorrect username/password combination"],
   reservationForm: ["Reservation fields cannot be blank"]
  },
- session: { currentUserId: 3}
+ session: { 
+  currentUser: {
+     id: 1,
+     username: "Person One",
+     email: "person1@gmail.com"
+     }
+  }
 }

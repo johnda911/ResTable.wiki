@@ -58,7 +58,7 @@
      userId: 2 
     },
   },
-  savedRestaurants: {
+  favorites: {
   　6: {
      id: 6,
      restaurantId: 4,

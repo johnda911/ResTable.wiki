@@ -84,7 +84,7 @@
  },
  errors: {
   login: ["Incorrect username/password combination"],
-  reservationForm: ["Reservation fields cannot be blank"]
+  submitForm: ["Required fields cannot be blank"]
  },
  session: { 
   currentUser: {

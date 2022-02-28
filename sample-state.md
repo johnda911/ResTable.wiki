@@ -80,7 +80,7 @@
  },
  ui: {
   loading: true/false,
-  modalOpen: true/false
+  modal: true/false
  },
  errors: {
   login: ["Incorrect username/password combination"],

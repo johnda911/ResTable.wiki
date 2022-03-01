@@ -39,7 +39,6 @@
 - index on `name`
 - `has_many` `comments`
 - `has_many` `commenters`
-- `has_many` `reservations`
 
 ## `reservations`
 | **column name** | **data type** | **details**           |

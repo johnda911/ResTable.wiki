@@ -38,7 +38,7 @@
 
 - index on `name`
 - `has_many` `users`
-- `has_many` `commenters`
+- `has_many` `comments`
 - `has_many` `reservations`
 
 ## `reservations`
@@ -77,7 +77,6 @@
 - index on `user_id`
 - `belongs_to` `user`
 - `belongs_to` `restaurant`
-- `has_many` `commented_users`
 
 ## `favorites`
 | **column name** | **data type** | **details**           |

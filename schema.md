@@ -37,8 +37,8 @@
 | `created_at`      | datetime      | not null              |
 
 - index on `name`
-- `has_many` `users`
 - `has_many` `comments`
+- `has_many` `commenters`
 - `has_many` `reservations`
 
 ## `reservations`

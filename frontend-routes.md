@@ -17,6 +17,11 @@ The following routes will be defined in the `App` Component, and will render the
         - `SearchResultIndexItems`
         - `SearchResultIndexFilters`
 
+**Restaurants' Index**
+* `/`
+    * `RestaurantsIndex`
+    * `RestaurantsIndexItems`
+
 **User's Profile**
 * `/users/:userId`
     * `ProfileBanner`

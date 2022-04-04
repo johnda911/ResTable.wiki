@@ -24,7 +24,7 @@
 ### `comments`
 * `POST /api/comments` - create a restaurant review comment
 * `DELETE /api/comments/:id` - delete a restaurant review comment
-* `DPATCH /api/comments/:id` - edit a restaurant review comment
+* `PATCH /api/comments/:id` - edit a restaurant review comment
 
 ### `favorites`
 * `POST /api/favorites` - save a restaurant in the user's favorite list
